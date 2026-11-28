@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-11-27T16:15:51",
+  "actualizado": "2026-11-28T15:09:39",
   "torneos": [
-    {
-      "club": "Foressos Club de Golf",
-      "nombre": "Torneo MSC Cruceros",
-      "fecha": "2026-11-27",
-      "url": "https://foressosclubgolf.com/torneos/",
-      "nuevo": false
-    },
     {
       "club": "Club de Golf Escorpión",
       "nombre": "COPA ESCORPIÓN",
@@ -356,7 +349,7 @@
       "nombre": "WAGR PANORAMICA",
       "fecha": "2027-03-19",
       "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
@@ -370,7 +363,7 @@
       "nombre": "OM - KEYHOLE",
       "fecha": "2027-03-27",
       "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
@@ -384,28 +377,28 @@
       "nombre": "CAMPEONATO LUNS",
       "fecha": "2027-04-24",
       "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Panorámica Golf",
       "nombre": "CAMPEONATO GASTRONOMIC",
       "fecha": "2027-04-30",
       "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Panorámica Golf",
       "nombre": "CAMPEONATO GASTRONOMIC",
       "fecha": "2027-05-01",
       "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Panorámica Golf",
       "nombre": "OM CLUB",
       "fecha": "2027-05-15",
       "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
@@ -419,7 +412,7 @@
       "nombre": "TORNEO IPT COSTA BLANCA",
       "fecha": "2027-05-30",
       "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
@@ -433,14 +426,14 @@
       "nombre": "CAMPEONATO SENIOR Y MID AMATEUR",
       "fecha": "2027-06-12",
       "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Panorámica Golf",
       "nombre": "OM CLUB",
       "fecha": "2027-06-26",
       "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
@@ -454,14 +447,14 @@
       "nombre": "XXXIII ANIVERSARIO PANORÁMICA",
       "fecha": "2027-08-15",
       "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Panorámica Golf",
       "nombre": "CAMPEONATO LOCOS X EL GOLF",
       "fecha": "2027-08-21",
       "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
@@ -489,28 +482,28 @@
       "nombre": "OM CLUB",
       "fecha": "2027-09-25",
       "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Panorámica Golf",
       "nombre": "CAMPEONATO GASTRONOMIC",
       "fecha": "2027-10-01",
       "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Panorámica Golf",
       "nombre": "CAMPEONATO GASTRONOMIC",
       "fecha": "2027-10-02",
       "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Panorámica Golf",
       "nombre": "WAGR PANORAMICA",
       "fecha": "2027-10-08",
       "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
@@ -524,7 +517,7 @@
       "nombre": "OM CLUB",
       "fecha": "2027-10-31",
       "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
@@ -538,7 +531,7 @@
       "nombre": "FINAL CIRCUITO LEGACY",
       "fecha": "2027-11-20",
       "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
