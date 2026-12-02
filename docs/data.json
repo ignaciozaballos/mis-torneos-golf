@@ -1,20 +1,6 @@
 {
-  "actualizado": "2026-11-30T18:33:26",
+  "actualizado": "2026-12-02T01:25:25",
   "torneos": [
-    {
-      "club": "Oliva Nova Beach & Golf Resort",
-      "nombre": "Doble de profesionales",
-      "fecha": "2026-11-30",
-      "url": "https://www.olivanova.com/deporte-ocio-golf-torneos",
-      "nuevo": false
-    },
-    {
-      "club": "Club de Golf El Bosque",
-      "nombre": "LIGUILLA SENIOR MASCULINA ZONA VLC/CS",
-      "fecha": "2026-12-01",
-      "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": false
-    },
     {
       "club": "Foressos Club de Golf",
       "nombre": "Torneo de Noveles Infantil",
@@ -58,13 +44,6 @@
       "nuevo": false
     },
     {
-      "club": "Golf Parador El Saler",
-      "nombre": "XLII Trofeo Parador El Saler",
-      "fecha": "2026-12-12",
-      "url": "https://paradores.es/es/node/22455",
-      "nuevo": false
-    },
-    {
       "club": "Oliva Nova Beach & Golf Resort",
       "nombre": "Torneo de Navidad",
       "fecha": "2026-12-12",
@@ -76,13 +55,6 @@
       "nombre": "Torneo Noveles",
       "fecha": "2026-12-12",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": false
-    },
-    {
-      "club": "Golf Parador El Saler",
-      "nombre": "Trofeo Escuela Juvenil Diciembre 2026",
-      "fecha": "2026-12-13",
-      "url": "https://paradores.es/es/node/22461",
       "nuevo": false
     },
     {
@@ -98,6 +70,13 @@
       "fecha": "2026-12-16",
       "url": "https://clubescorpion.com/evento/senior-damas-escorpion-2/",
       "nuevo": false
+    },
+    {
+      "club": "Club de Golf Escorpión",
+      "nombre": "Convocatoria Asamblea General Ordinaria 17-12-2026",
+      "fecha": "2026-12-17",
+      "url": "https://clubescorpion.com/evento/convocatoria-asamblea-general-ordinaria-17-12-2026/",
+      "nuevo": true
     },
     {
       "club": "Club de Golf El Bosque",
@@ -146,13 +125,6 @@
       "nombre": "TORNEO NAVIDAD",
       "fecha": "2026-12-19",
       "url": "https://mediterraneo.golf/torneos/",
-      "nuevo": false
-    },
-    {
-      "club": "Golf Parador El Saler",
-      "nombre": "Circuito Masculino y Femenino CV",
-      "fecha": "2026-12-20",
-      "url": "https://paradores.es/es/node/22434",
       "nuevo": false
     },
     {
@@ -409,10 +381,24 @@
     },
     {
       "club": "Club de Golf El Bosque",
+      "nombre": "Campeonato Internacional de España Sub-18",
+      "fecha": "2027-09-01",
+      "url": "https://www.elbosquegolf.com/torneos/",
+      "nuevo": true
+    },
+    {
+      "club": "Club de Golf El Bosque",
       "nombre": "AESGOLF PAREJAS CABALLEROS CV",
       "fecha": "2027-09-09",
       "url": "https://www.elbosquegolf.com/torneos/",
       "nuevo": false
+    },
+    {
+      "club": "Club de Golf El Bosque",
+      "nombre": "VII Interclubs Pairs Trophy 2026 ACGCBCV",
+      "fecha": "2027-09-11",
+      "url": "https://www.elbosquegolf.com/torneos/",
+      "nuevo": true
     },
     {
       "club": "Club de Golf El Bosque",
