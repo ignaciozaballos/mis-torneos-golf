@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T01:25:25",
+  "actualizado": "2026-12-03T06:26:18",
   "torneos": [
     {
       "club": "Foressos Club de Golf",
@@ -44,6 +44,13 @@
       "nuevo": false
     },
     {
+      "club": "Golf Parador El Saler",
+      "nombre": "XLII Trofeo Parador El Saler",
+      "fecha": "2026-12-12",
+      "url": "https://paradores.es/es/node/22455",
+      "nuevo": true
+    },
+    {
       "club": "Oliva Nova Beach & Golf Resort",
       "nombre": "Torneo de Navidad",
       "fecha": "2026-12-12",
@@ -56,6 +63,13 @@
       "fecha": "2026-12-12",
       "url": "https://www.elbosquegolf.com/torneos/",
       "nuevo": false
+    },
+    {
+      "club": "Golf Parador El Saler",
+      "nombre": "Trofeo Escuela Juvenil Diciembre 2026",
+      "fecha": "2026-12-13",
+      "url": "https://paradores.es/es/node/22461",
+      "nuevo": true
     },
     {
       "club": "Club de Golf El Bosque",
@@ -76,7 +90,7 @@
       "nombre": "Convocatoria Asamblea General Ordinaria 17-12-2026",
       "fecha": "2026-12-17",
       "url": "https://clubescorpion.com/evento/convocatoria-asamblea-general-ordinaria-17-12-2026/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
@@ -128,6 +142,13 @@
       "nuevo": false
     },
     {
+      "club": "Golf Parador El Saler",
+      "nombre": "Circuito Masculino y Femenino CV",
+      "fecha": "2026-12-20",
+      "url": "https://paradores.es/es/node/22434",
+      "nuevo": true
+    },
+    {
       "club": "Club de Golf El Bosque",
       "nombre": "18H Torneo Mensual Infantil",
       "fecha": "2026-12-20",
@@ -140,6 +161,13 @@
       "fecha": "2026-12-20",
       "url": "https://www.elbosquegolf.com/torneos/",
       "nuevo": false
+    },
+    {
+      "club": "Club de Golf Escorpión",
+      "nombre": "MENSUAL JUVENIL ESCUELA",
+      "fecha": "2026-12-23",
+      "url": "https://clubescorpion.com/evento/mensual-juvenil-escuela-2/",
+      "nuevo": true
     },
     {
       "club": "Club de Golf Escorpión",
@@ -384,7 +412,7 @@
       "nombre": "Campeonato Internacional de España Sub-18",
       "fecha": "2027-09-01",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
@@ -398,7 +426,7 @@
       "nombre": "VII Interclubs Pairs Trophy 2026 ACGCBCV",
       "fecha": "2027-09-11",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
