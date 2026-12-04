@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T06:26:18",
+  "actualizado": "2026-12-04T14:25:51",
   "torneos": [
     {
       "club": "Foressos Club de Golf",
@@ -48,7 +48,7 @@
       "nombre": "XLII Trofeo Parador El Saler",
       "fecha": "2026-12-12",
       "url": "https://paradores.es/es/node/22455",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Oliva Nova Beach & Golf Resort",
@@ -69,7 +69,7 @@
       "nombre": "Trofeo Escuela Juvenil Diciembre 2026",
       "fecha": "2026-12-13",
       "url": "https://paradores.es/es/node/22461",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
@@ -101,10 +101,10 @@
     },
     {
       "club": "Club de Golf Escorpión",
-      "nombre": "SOCIAL NAVIDAD",
+      "nombre": "SOCIAL DICIEMBRE 2026",
       "fecha": "2026-12-19",
       "url": "https://clubescorpion.com/evento/social-navidad-3/",
-      "nuevo": false
+      "nuevo": true
     },
     {
       "club": "Foressos Club de Golf",
@@ -146,7 +146,7 @@
       "nombre": "Circuito Masculino y Femenino CV",
       "fecha": "2026-12-20",
       "url": "https://paradores.es/es/node/22434",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
@@ -167,7 +167,7 @@
       "nombre": "MENSUAL JUVENIL ESCUELA",
       "fecha": "2026-12-23",
       "url": "https://clubescorpion.com/evento/mensual-juvenil-escuela-2/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf Escorpión",
@@ -504,6 +504,20 @@
       "fecha": "2027-11-21",
       "url": "https://www.elbosquegolf.com/torneos/",
       "nuevo": false
+    },
+    {
+      "club": "Foressos Club de Golf",
+      "nombre": "Torneo de Noveles",
+      "fecha": "2027-12-10",
+      "url": "https://foressosclubgolf.com/torneos/",
+      "nuevo": true
+    },
+    {
+      "club": "Foressos Club de Golf",
+      "nombre": "Torneo Foressos",
+      "fecha": "2027-12-16",
+      "url": "https://foressosclubgolf.com/torneos/",
+      "nuevo": true
     },
     {
       "club": "Club de Golf El Bosque",
