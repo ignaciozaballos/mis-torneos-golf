@@ -1,18 +1,11 @@
 {
-  "actualizado": "2026-12-04T14:25:51",
+  "actualizado": "2026-12-05T15:16:42",
   "torneos": [
     {
       "club": "Foressos Club de Golf",
       "nombre": "Torneo de Noveles Infantil",
       "fecha": "2026-12-05",
       "url": "https://foressosclubgolf.com/torneos/",
-      "nuevo": false
-    },
-    {
-      "club": "Panorámica Golf",
-      "nombre": "TORNEO OM INDIVIDUAL",
-      "fecha": "2026-12-05",
-      "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
       "nuevo": false
     },
     {
@@ -104,7 +97,7 @@
       "nombre": "SOCIAL DICIEMBRE 2026",
       "fecha": "2026-12-19",
       "url": "https://clubescorpion.com/evento/social-navidad-3/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Foressos Club de Golf",
@@ -510,14 +503,14 @@
       "nombre": "Torneo de Noveles",
       "fecha": "2027-12-10",
       "url": "https://foressosclubgolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Foressos Club de Golf",
       "nombre": "Torneo Foressos",
       "fecha": "2027-12-16",
       "url": "https://foressosclubgolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
