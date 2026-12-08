@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T18:38:08",
+  "actualizado": "2026-12-08T17:46:05",
   "torneos": [
     {
       "club": "Foressos Club de Golf",
@@ -125,7 +125,7 @@
       "nombre": "Torneo de Noveles",
       "fecha": "2026-12-20",
       "url": "https://foressosclubgolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Golf Parador El Saler",
@@ -174,14 +174,14 @@
       "nombre": "MENSUAL JUVENIL ENERO",
       "fecha": "2027-01-09",
       "url": "https://clubescorpion.com/evento/mensual-juvenil-enero-3/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf Escorpión",
       "nombre": "PADRES E HIJOS 2027",
       "fecha": "2027-01-16",
       "url": "https://clubescorpion.com/evento/padres-e-hijos-2027/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
