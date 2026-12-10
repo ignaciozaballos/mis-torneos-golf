@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-09T20:04:36",
+  "actualizado": "2026-12-10T22:02:17",
   "torneos": [
-    {
-      "club": "Club de Golf Escorpión",
-      "nombre": "NARANJA DE ORO 2026",
-      "fecha": "2026-12-09",
-      "url": "https://clubescorpion.com/evento/naranja-de-oro/",
-      "nuevo": false
-    },
     {
       "club": "Club de Golf Escorpión",
       "nombre": "COPA PRESIDENTE 2026",
@@ -87,10 +80,10 @@
     },
     {
       "club": "Club de Golf El Bosque",
-      "nombre": "Torneo Memorial Alfonso Pinto",
+      "nombre": "VIII Torneo Memorial Alfonso Pinto",
       "fecha": "2026-12-19",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": false
+      "nuevo": true
     },
     {
       "club": "Panorámica Golf",
@@ -168,6 +161,20 @@
       "fecha": "2027-01-09",
       "url": "https://clubescorpion.com/evento/mensual-juvenil-enero-3/",
       "nuevo": false
+    },
+    {
+      "club": "Club de Golf El Bosque",
+      "nombre": "18H Torneo Padres e Hijos",
+      "fecha": "2027-01-09",
+      "url": "https://www.elbosquegolf.com/torneos/",
+      "nuevo": true
+    },
+    {
+      "club": "Club de Golf El Bosque",
+      "nombre": "9H Torneo Padres e Hijos",
+      "fecha": "2027-01-09",
+      "url": "https://www.elbosquegolf.com/torneos/",
+      "nuevo": true
     },
     {
       "club": "Club de Golf Escorpión",
