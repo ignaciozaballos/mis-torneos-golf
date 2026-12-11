@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T22:02:17",
+  "actualizado": "2026-12-11T22:57:16",
   "torneos": [
     {
       "club": "Club de Golf Escorpión",
@@ -66,10 +66,10 @@
     },
     {
       "club": "Club de Golf Escorpión",
-      "nombre": "SOCIAL DICIEMBRE 2026",
+      "nombre": "SOCIAL DICIEMBRE 2026 (18 Y 9 HOYOS)",
       "fecha": "2026-12-19",
       "url": "https://clubescorpion.com/evento/social-navidad-3/",
-      "nuevo": false
+      "nuevo": true
     },
     {
       "club": "Foressos Club de Golf",
@@ -83,7 +83,7 @@
       "nombre": "VIII Torneo Memorial Alfonso Pinto",
       "fecha": "2026-12-19",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Panorámica Golf",
@@ -163,25 +163,25 @@
       "nuevo": false
     },
     {
+      "club": "Club de Golf Escorpión",
+      "nombre": "PADRES E HIJOS 2027",
+      "fecha": "2027-01-16",
+      "url": "https://clubescorpion.com/evento/padres-e-hijos-2027/",
+      "nuevo": false
+    },
+    {
       "club": "Club de Golf El Bosque",
       "nombre": "18H Torneo Padres e Hijos",
-      "fecha": "2027-01-09",
+      "fecha": "2027-01-16",
       "url": "https://www.elbosquegolf.com/torneos/",
       "nuevo": true
     },
     {
       "club": "Club de Golf El Bosque",
       "nombre": "9H Torneo Padres e Hijos",
-      "fecha": "2027-01-09",
+      "fecha": "2027-01-16",
       "url": "https://www.elbosquegolf.com/torneos/",
       "nuevo": true
-    },
-    {
-      "club": "Club de Golf Escorpión",
-      "nombre": "PADRES E HIJOS 2027",
-      "fecha": "2027-01-16",
-      "url": "https://clubescorpion.com/evento/padres-e-hijos-2027/",
-      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
