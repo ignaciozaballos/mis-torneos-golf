@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T22:57:16",
+  "actualizado": "2026-12-12T21:41:42",
   "torneos": [
     {
       "club": "Club de Golf Escorpión",
@@ -20,13 +20,6 @@
       "nombre": "Torneo de Navidad",
       "fecha": "2026-12-12",
       "url": "https://www.olivanova.com/files/uploads/Torneo_Golf_Navidad_2026.jpg",
-      "nuevo": false
-    },
-    {
-      "club": "Club de Golf El Bosque",
-      "nombre": "Torneo Noveles",
-      "fecha": "2026-12-12",
-      "url": "https://www.elbosquegolf.com/torneos/",
       "nuevo": false
     },
     {
@@ -69,7 +62,7 @@
       "nombre": "SOCIAL DICIEMBRE 2026 (18 Y 9 HOYOS)",
       "fecha": "2026-12-19",
       "url": "https://clubescorpion.com/evento/social-navidad-3/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Foressos Club de Golf",
@@ -174,14 +167,14 @@
       "nombre": "18H Torneo Padres e Hijos",
       "fecha": "2027-01-16",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
       "nombre": "9H Torneo Padres e Hijos",
       "fecha": "2027-01-16",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
