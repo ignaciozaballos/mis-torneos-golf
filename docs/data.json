@@ -1,39 +1,11 @@
 {
-  "actualizado": "2026-12-12T21:41:42",
+  "actualizado": "2026-12-13T20:59:12",
   "torneos": [
-    {
-      "club": "Club de Golf Escorpión",
-      "nombre": "COPA PRESIDENTE 2026",
-      "fecha": "2026-12-12",
-      "url": "https://clubescorpion.com/evento/copa-presidente-2026/",
-      "nuevo": false
-    },
-    {
-      "club": "Golf Parador El Saler",
-      "nombre": "XLII Trofeo Parador El Saler",
-      "fecha": "2026-12-12",
-      "url": "https://paradores.es/es/node/22455",
-      "nuevo": false
-    },
-    {
-      "club": "Oliva Nova Beach & Golf Resort",
-      "nombre": "Torneo de Navidad",
-      "fecha": "2026-12-12",
-      "url": "https://www.olivanova.com/files/uploads/Torneo_Golf_Navidad_2026.jpg",
-      "nuevo": false
-    },
     {
       "club": "Golf Parador El Saler",
       "nombre": "Trofeo Escuela Juvenil Diciembre 2026",
       "fecha": "2026-12-13",
       "url": "https://paradores.es/es/node/22461",
-      "nuevo": false
-    },
-    {
-      "club": "Club de Golf El Bosque",
-      "nombre": "VIII Damas MARFIL HERITAGE",
-      "fecha": "2026-12-13",
-      "url": "https://www.elbosquegolf.com/torneos/",
       "nuevo": false
     },
     {
