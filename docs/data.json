@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T01:58:18",
+  "actualizado": "2026-12-16T16:46:31",
   "torneos": [
     {
       "club": "Club de Golf Escorpión",
@@ -98,6 +98,13 @@
       "fecha": "2026-12-23",
       "url": "https://clubescorpion.com/evento/mensual-juvenil-escuela-2/",
       "nuevo": false
+    },
+    {
+      "club": "Club de Golf El Bosque",
+      "nombre": "Salidas socios NOCHEBUENA",
+      "fecha": "2026-12-24",
+      "url": "https://www.elbosquegolf.com/torneos/",
+      "nuevo": true
     },
     {
       "club": "Club de Golf Escorpión",
