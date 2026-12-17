@@ -1,25 +1,11 @@
 {
-  "actualizado": "2026-12-16T16:46:31",
+  "actualizado": "2026-12-17T12:30:24",
   "torneos": [
-    {
-      "club": "Club de Golf Escorpión",
-      "nombre": "SENIOR DAMAS ESCORPIÓN",
-      "fecha": "2026-12-16",
-      "url": "https://clubescorpion.com/evento/senior-damas-escorpion-2/",
-      "nuevo": false
-    },
     {
       "club": "Club de Golf Escorpión",
       "nombre": "Convocatoria Asamblea General Ordinaria 17-12-2026",
       "fecha": "2026-12-17",
       "url": "https://clubescorpion.com/evento/convocatoria-asamblea-general-ordinaria-17-12-2026/",
-      "nuevo": false
-    },
-    {
-      "club": "Club de Golf El Bosque",
-      "nombre": "Torneo LPG",
-      "fecha": "2026-12-17",
-      "url": "https://www.elbosquegolf.com/torneos/",
       "nuevo": false
     },
     {
@@ -104,7 +90,7 @@
       "nombre": "Salidas socios NOCHEBUENA",
       "fecha": "2026-12-24",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf Escorpión",
@@ -147,6 +133,13 @@
       "fecha": "2027-01-16",
       "url": "https://www.elbosquegolf.com/torneos/",
       "nuevo": false
+    },
+    {
+      "club": "Golf Parador El Saler",
+      "nombre": "Trofeo Escuela Juvenil Enero 2027",
+      "fecha": "2027-01-17",
+      "url": "https://paradores.es/es/node/23250",
+      "nuevo": true
     },
     {
       "club": "Club de Golf El Bosque",
