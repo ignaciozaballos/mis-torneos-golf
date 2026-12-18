@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-17T12:30:24",
+  "actualizado": "2026-12-18T12:05:41",
   "torneos": [
-    {
-      "club": "Club de Golf Escorpión",
-      "nombre": "Convocatoria Asamblea General Ordinaria 17-12-2026",
-      "fecha": "2026-12-17",
-      "url": "https://clubescorpion.com/evento/convocatoria-asamblea-general-ordinaria-17-12-2026/",
-      "nuevo": false
-    },
     {
       "club": "Club de Golf Escorpión",
       "nombre": "SOCIAL DICIEMBRE 2026 (18 Y 9 HOYOS)",
@@ -20,13 +13,6 @@
       "nombre": "Torneo Navidad Foressos",
       "fecha": "2026-12-19",
       "url": "https://foressosclubgolf.com/torneos/",
-      "nuevo": false
-    },
-    {
-      "club": "Club de Golf El Bosque",
-      "nombre": "VIII Torneo Memorial Alfonso Pinto",
-      "fecha": "2026-12-19",
-      "url": "https://www.elbosquegolf.com/torneos/",
       "nuevo": false
     },
     {
@@ -139,7 +125,7 @@
       "nombre": "Trofeo Escuela Juvenil Enero 2027",
       "fecha": "2027-01-17",
       "url": "https://paradores.es/es/node/23250",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
@@ -154,6 +140,13 @@
       "fecha": "2027-01-23",
       "url": "https://clubescorpion.com/evento/social-enero-3/",
       "nuevo": false
+    },
+    {
+      "club": "Golf Parador El Saler",
+      "nombre": "Trofeo Bienvenida Senior CV 2027",
+      "fecha": "2027-01-23",
+      "url": "https://paradores.es/es/node/23259",
+      "nuevo": true
     },
     {
       "club": "Club de Golf Escorpión",
@@ -175,6 +168,13 @@
       "fecha": "2027-02-06",
       "url": "https://clubescorpion.com/evento/social-febrero-5/",
       "nuevo": false
+    },
+    {
+      "club": "Golf Parador El Saler",
+      "nombre": "Trofeo Escuela Juvenil Febrero 2027",
+      "fecha": "2027-02-07",
+      "url": "https://paradores.es/es/node/23262",
+      "nuevo": true
     },
     {
       "club": "Club de Golf Escorpión",
@@ -219,6 +219,13 @@
       "nuevo": false
     },
     {
+      "club": "Golf Parador El Saler",
+      "nombre": "Trofeo Seniors Caballeros Parador El Saler 2027",
+      "fecha": "2027-02-18",
+      "url": "https://paradores.es/es/node/23265",
+      "nuevo": true
+    },
+    {
       "club": "Club de Golf Escorpión",
       "nombre": "CTO. INDIVIDUAL DEL CLUB SENIOR",
       "fecha": "2027-02-20",
@@ -245,6 +252,34 @@
       "fecha": "2027-02-27",
       "url": "https://clubescorpion.com/evento/social-pp-3/",
       "nuevo": false
+    },
+    {
+      "club": "Golf Parador El Saler",
+      "nombre": "Campeonato del Club Individual 2027",
+      "fecha": "2027-02-27",
+      "url": "https://paradores.es/es/node/23268",
+      "nuevo": true
+    },
+    {
+      "club": "Golf Parador El Saler",
+      "nombre": "V Liguilla Interclubs Femenina 2",
+      "fecha": "2027-03-03",
+      "url": "https://paradores.es/es/node/23274",
+      "nuevo": true
+    },
+    {
+      "club": "Golf Parador El Saler",
+      "nombre": "Torneo Locos por el Golf Marzo 2026",
+      "fecha": "2027-03-04",
+      "url": "https://paradores.es/es/node/23277",
+      "nuevo": true
+    },
+    {
+      "club": "Golf Parador El Saler",
+      "nombre": "Campeonato del Club Parejas 2027",
+      "fecha": "2027-03-06",
+      "url": "https://paradores.es/es/node/23280",
+      "nuevo": true
     },
     {
       "club": "Club de Golf El Bosque",
