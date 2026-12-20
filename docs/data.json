@@ -1,34 +1,6 @@
 {
-  "actualizado": "2026-12-19T11:35:06",
+  "actualizado": "2026-12-20T11:43:19",
   "torneos": [
-    {
-      "club": "Club de Golf Escorpión",
-      "nombre": "SOCIAL DICIEMBRE 2026 (18 Y 9 HOYOS)",
-      "fecha": "2026-12-19",
-      "url": "https://clubescorpion.com/evento/social-navidad-3/",
-      "nuevo": false
-    },
-    {
-      "club": "Foressos Club de Golf",
-      "nombre": "Torneo Navidad Foressos",
-      "fecha": "2026-12-19",
-      "url": "https://foressosclubgolf.com/torneos/",
-      "nuevo": false
-    },
-    {
-      "club": "La Sella Golf Resort & Spa",
-      "nombre": "TORNEO DE NAVIDAD 2026",
-      "fecha": "2026-12-19",
-      "url": "https://lasellagolf.com/competiciones/torneo-de-navidad-2026",
-      "nuevo": false
-    },
-    {
-      "club": "Mediterráneo Golf",
-      "nombre": "TORNEO NAVIDAD",
-      "fecha": "2026-12-19",
-      "url": "https://mediterraneo.golf/torneos/",
-      "nuevo": false
-    },
     {
       "club": "Foressos Club de Golf",
       "nombre": "Torneo de Noveles",
@@ -41,7 +13,7 @@
       "nombre": "Circuito Masculino y Femenino CV 4/4 2026",
       "fecha": "2026-12-20",
       "url": "https://paradores.es/es/node/22434",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
@@ -56,6 +28,13 @@
       "fecha": "2026-12-20",
       "url": "https://www.elbosquegolf.com/torneos/",
       "nuevo": false
+    },
+    {
+      "club": "Panorámica Golf",
+      "nombre": "TORNEO REMARE",
+      "fecha": "2026-12-20",
+      "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
+      "nuevo": true
     },
     {
       "club": "Club de Golf Escorpión",
