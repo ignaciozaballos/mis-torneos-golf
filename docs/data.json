@@ -1,41 +1,6 @@
 {
-  "actualizado": "2026-12-20T11:43:19",
+  "actualizado": "2026-12-21T14:26:29",
   "torneos": [
-    {
-      "club": "Foressos Club de Golf",
-      "nombre": "Torneo de Noveles",
-      "fecha": "2026-12-20",
-      "url": "https://foressosclubgolf.com/torneos/",
-      "nuevo": false
-    },
-    {
-      "club": "Golf Parador El Saler",
-      "nombre": "Circuito Masculino y Femenino CV 4/4 2026",
-      "fecha": "2026-12-20",
-      "url": "https://paradores.es/es/node/22434",
-      "nuevo": false
-    },
-    {
-      "club": "Club de Golf El Bosque",
-      "nombre": "18H Torneo Mensual Infantil",
-      "fecha": "2026-12-20",
-      "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": false
-    },
-    {
-      "club": "Club de Golf El Bosque",
-      "nombre": "9H Torneo Mensual Infantil",
-      "fecha": "2026-12-20",
-      "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": false
-    },
-    {
-      "club": "Panorámica Golf",
-      "nombre": "TORNEO REMARE",
-      "fecha": "2026-12-20",
-      "url": "https://www.panoramicaclubdegolf.com/competiciones.html",
-      "nuevo": true
-    },
     {
       "club": "Club de Golf Escorpión",
       "nombre": "MENSUAL JUVENIL ESCUELA",
@@ -72,11 +37,25 @@
       "nuevo": false
     },
     {
+      "club": "Foressos Club de Golf",
+      "nombre": "Torneo de Noveles",
+      "fecha": "2027-01-10",
+      "url": "https://foressosclubgolf.com/torneos/",
+      "nuevo": true
+    },
+    {
       "club": "Club de Golf Escorpión",
       "nombre": "PADRES E HIJOS 2027",
       "fecha": "2027-01-16",
       "url": "https://clubescorpion.com/evento/padres-e-hijos-2027/",
       "nuevo": false
+    },
+    {
+      "club": "Foressos Club de Golf",
+      "nombre": "Torneo Foressos",
+      "fecha": "2027-01-16",
+      "url": "https://foressosclubgolf.com/torneos/",
+      "nuevo": true
     },
     {
       "club": "Club de Golf El Bosque",
@@ -252,6 +231,13 @@
       "fecha": "2027-03-06",
       "url": "https://paradores.es/es/node/23280",
       "nuevo": false
+    },
+    {
+      "club": "Golf Parador El Saler",
+      "nombre": "Trofeo Escuela Juvenil Marzo 2027",
+      "fecha": "2027-03-07",
+      "url": "https://paradores.es/es/node/23283",
+      "nuevo": true
     },
     {
       "club": "Club de Golf El Bosque",
@@ -468,20 +454,6 @@
       "nombre": "DAMAS OPTICA JESUS",
       "fecha": "2027-11-21",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": false
-    },
-    {
-      "club": "Foressos Club de Golf",
-      "nombre": "Torneo de Noveles",
-      "fecha": "2027-12-10",
-      "url": "https://foressosclubgolf.com/torneos/",
-      "nuevo": false
-    },
-    {
-      "club": "Foressos Club de Golf",
-      "nombre": "Torneo Foressos",
-      "fecha": "2027-12-16",
-      "url": "https://foressosclubgolf.com/torneos/",
       "nuevo": false
     },
     {
