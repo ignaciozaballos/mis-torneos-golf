@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22T13:36:10",
+  "actualizado": "2026-12-23T13:12:36",
   "torneos": [
     {
       "club": "Club de Golf Escorpión",
@@ -23,11 +23,18 @@
       "nuevo": false
     },
     {
+      "club": "Club de Golf El Bosque",
+      "nombre": "Salidas socios NOCHEVIEJA",
+      "fecha": "2026-12-31",
+      "url": "https://www.elbosquegolf.com/torneos/",
+      "nuevo": true
+    },
+    {
       "club": "Club de Golf Escorpión",
-      "nombre": "ROSCON DE REYES P&P",
+      "nombre": "ROSCÓN DE REYES P&P",
       "fecha": "2027-01-04",
       "url": "https://clubescorpion.com/evento/roscon-de-reyes-pp/",
-      "nuevo": false
+      "nuevo": true
     },
     {
       "club": "Club de Golf Escorpión",
@@ -104,7 +111,7 @@
       "nombre": "Campeonato del Club Parejas",
       "fecha": "2027-01-24",
       "url": "https://foressosclubgolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf Escorpión",
@@ -118,7 +125,7 @@
       "nombre": "Campeonato del Club Individual",
       "fecha": "2027-01-31",
       "url": "https://foressosclubgolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf Escorpión",
