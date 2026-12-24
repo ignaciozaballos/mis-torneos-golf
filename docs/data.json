@@ -1,13 +1,6 @@
 {
-  "actualizado": "2026-12-23T13:12:36",
+  "actualizado": "2026-12-24T13:22:12",
   "torneos": [
-    {
-      "club": "Club de Golf Escorpión",
-      "nombre": "MENSUAL JUVENIL ESCUELA",
-      "fecha": "2026-12-23",
-      "url": "https://clubescorpion.com/evento/mensual-juvenil-escuela-2/",
-      "nuevo": false
-    },
     {
       "club": "Club de Golf El Bosque",
       "nombre": "Salidas socios NOCHEBUENA",
@@ -27,14 +20,14 @@
       "nombre": "Salidas socios NOCHEVIEJA",
       "fecha": "2026-12-31",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf Escorpión",
       "nombre": "ROSCÓN DE REYES P&P",
       "fecha": "2027-01-04",
       "url": "https://clubescorpion.com/evento/roscon-de-reyes-pp/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf Escorpión",
