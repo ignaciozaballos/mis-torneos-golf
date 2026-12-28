@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T12:45:38",
+  "actualizado": "2026-12-28T15:43:57",
   "torneos": [
     {
       "club": "Club de Golf Escorpión",
@@ -28,6 +28,13 @@
       "fecha": "2027-01-09",
       "url": "https://clubescorpion.com/evento/mensual-juvenil-enero-3/",
       "nuevo": false
+    },
+    {
+      "club": "Foressos Club de Golf",
+      "nombre": "Torneo de Yoingolf",
+      "fecha": "2027-01-09",
+      "url": "https://foressosclubgolf.com/torneos/",
+      "nuevo": true
     },
     {
       "club": "Foressos Club de Golf",
