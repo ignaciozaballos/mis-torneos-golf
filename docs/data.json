@@ -1,19 +1,19 @@
 {
-  "actualizado": "2026-12-31T13:58:17",
+  "actualizado": "2027-01-01T14:37:07",
   "torneos": [
-    {
-      "club": "Club de Golf El Bosque",
-      "nombre": "Salidas socios NOCHEVIEJA",
-      "fecha": "2026-12-31",
-      "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": false
-    },
     {
       "club": "Club de Golf Escorpión",
       "nombre": "ROSCÓN DE REYES P&P",
       "fecha": "2027-01-04",
       "url": "https://clubescorpion.com/evento/roscon-de-reyes-pp/",
       "nuevo": false
+    },
+    {
+      "club": "Foressos Club de Golf",
+      "nombre": "Salida a tiro · 09:00",
+      "fecha": "2027-01-07",
+      "url": "https://foressosclubgolf.com/torneos/",
+      "nuevo": true
     },
     {
       "club": "Club de Golf Escorpión",
@@ -23,24 +23,10 @@
       "nuevo": false
     },
     {
-      "club": "Foressos Club de Golf",
-      "nombre": "Torneo de Yoingolf",
-      "fecha": "2027-01-09",
-      "url": "https://foressosclubgolf.com/torneos/",
-      "nuevo": false
-    },
-    {
       "club": "Club de Golf El Bosque",
       "nombre": "TORNEO NOVELES",
       "fecha": "2027-01-09",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
-    },
-    {
-      "club": "Foressos Club de Golf",
-      "nombre": "Torneo de Noveles",
-      "fecha": "2027-01-10",
-      "url": "https://foressosclubgolf.com/torneos/",
       "nuevo": false
     },
     {
@@ -48,13 +34,6 @@
       "nombre": "PADRES E HIJOS 2027",
       "fecha": "2027-01-16",
       "url": "https://clubescorpion.com/evento/padres-e-hijos-2027/",
-      "nuevo": false
-    },
-    {
-      "club": "Foressos Club de Golf",
-      "nombre": "Torneo Foressos",
-      "fecha": "2027-01-16",
-      "url": "https://foressosclubgolf.com/torneos/",
       "nuevo": false
     },
     {
@@ -90,7 +69,7 @@
       "nombre": "SOCIAL ENERO 2027",
       "fecha": "2027-01-23",
       "url": "https://clubescorpion.com/evento/social-enero-3/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Golf Parador El Saler",
@@ -100,38 +79,24 @@
       "nuevo": false
     },
     {
-      "club": "Foressos Club de Golf",
-      "nombre": "Campeonato del Club Parejas",
-      "fecha": "2027-01-24",
-      "url": "https://foressosclubgolf.com/torneos/",
-      "nuevo": false
-    },
-    {
       "club": "Club de Golf El Bosque",
       "nombre": "18H Torneo Mensual Infantil",
       "fecha": "2027-01-24",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
       "nombre": "9H Torneo Mensual Infantil",
       "fecha": "2027-01-24",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf Escorpión",
       "nombre": "DAMAS COMITÉ J1",
       "fecha": "2027-01-27",
       "url": "https://clubescorpion.com/evento/damas-comite-j1-3/",
-      "nuevo": false
-    },
-    {
-      "club": "Foressos Club de Golf",
-      "nombre": "Campeonato del Club Individual",
-      "fecha": "2027-01-31",
-      "url": "https://foressosclubgolf.com/torneos/",
       "nuevo": false
     },
     {
@@ -153,7 +118,7 @@
       "nombre": "Torneo Noveles",
       "fecha": "2027-02-06",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Golf Parador El Saler",
@@ -188,7 +153,7 @@
       "nombre": "Torneo San Valentin",
       "fecha": "2027-02-13",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf Escorpión",
@@ -202,14 +167,14 @@
       "nombre": "18H Torneo Mensual Infantil",
       "fecha": "2027-02-14",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
       "nombre": "9H Torneo Mensual Infantil",
       "fecha": "2027-02-14",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf Escorpión",
@@ -293,7 +258,7 @@
       "nombre": "Torneo Noveles",
       "fecha": "2027-03-06",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Golf Parador El Saler",
@@ -314,14 +279,14 @@
       "nombre": "18H Torneo Mensual Infantil",
       "fecha": "2027-03-14",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
       "nombre": "9H Torneo Mensual Infantil",
       "fecha": "2027-03-14",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Panorámica Golf",
@@ -342,7 +307,7 @@
       "nombre": "Torneo Semana Santa",
       "fecha": "2027-03-27",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Panorámica Golf",
@@ -356,14 +321,14 @@
       "nombre": "Circuito Gambito",
       "fecha": "2027-04-10",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
       "nombre": "Torneo Noveles",
       "fecha": "2027-04-17",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
@@ -377,7 +342,7 @@
       "nombre": "Torneo Primavera",
       "fecha": "2027-04-24",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Panorámica Golf",
@@ -391,14 +356,14 @@
       "nombre": "18H Torneo Mensual Infantil",
       "fecha": "2027-04-25",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
       "nombre": "9H Torneo Mensual Infantil",
       "fecha": "2027-04-25",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Panorámica Golf",
@@ -419,7 +384,7 @@
       "nombre": "Torneo Noveles",
       "fecha": "2027-05-08",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Panorámica Golf",
@@ -440,21 +405,21 @@
       "nombre": "Torneo Cena de Verano",
       "fecha": "2027-05-22",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
       "nombre": "18H Torneo Mensual Infantil",
       "fecha": "2027-05-23",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
       "nombre": "9H Torneo Mensual Infantil",
       "fecha": "2027-05-23",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Panorámica Golf",
@@ -468,7 +433,7 @@
       "nombre": "Torneo Noveles",
       "fecha": "2027-06-05",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
@@ -489,7 +454,7 @@
       "nombre": "Torneo Verano",
       "fecha": "2027-06-26",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Panorámica Golf",
@@ -503,14 +468,14 @@
       "nombre": "18H Torneo Mensual Infantil",
       "fecha": "2027-06-27",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
       "nombre": "9H Torneo Mensual Infantil",
       "fecha": "2027-06-27",
       "url": "https://www.elbosquegolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
@@ -630,6 +595,13 @@
       "fecha": "2027-11-21",
       "url": "https://www.elbosquegolf.com/torneos/",
       "nuevo": false
+    },
+    {
+      "club": "Foressos Club de Golf",
+      "nombre": "La regularidad tiene su recompensa.",
+      "fecha": "2027-12-08",
+      "url": "https://foressosclubgolf.com/torneos/",
+      "nuevo": true
     },
     {
       "club": "Club de Golf El Bosque",
