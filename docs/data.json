@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T14:37:07",
+  "actualizado": "2027-01-02T13:08:49",
   "torneos": [
     {
       "club": "Club de Golf Escorpión",
@@ -13,7 +13,7 @@
       "nombre": "Salida a tiro · 09:00",
       "fecha": "2027-01-07",
       "url": "https://foressosclubgolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf Escorpión",
@@ -601,7 +601,7 @@
       "nombre": "La regularidad tiene su recompensa.",
       "fecha": "2027-12-08",
       "url": "https://foressosclubgolf.com/torneos/",
-      "nuevo": true
+      "nuevo": false
     },
     {
       "club": "Club de Golf El Bosque",
